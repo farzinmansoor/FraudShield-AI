@@ -1,0 +1,249 @@
+
+/* ==========================================================
+   FraudShield AI - Global Application Styles
+   ========================================================== */
+
+:root {
+    --fs-background: #0B1120;
+    --fs-surface: #111C2E;
+    --fs-border: #29374B;
+    --fs-primary: #2DD4BF;
+    --fs-primary-hover: #5EEAD4;
+    --fs-text: #F1F5F9;
+    --fs-muted: #94A3B8;
+}
+
+
+/* Main application layout */
+
+.stApp {
+    background-color: var(--fs-background);
+    color: var(--fs-text);
+}
+
+.block-container {
+    max-width: 1500px;
+    padding-top: 4rem;
+    padding-bottom: 3rem;
+}
+
+
+/* Typography */
+
+h1 {
+    font-weight: 750 !important;
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+}
+
+h2 {
+    font-weight: 650 !important;
+    letter-spacing: -0.020em;
+}
+
+h3 {
+    font-weight: 600 !important;
+    letter-spacing: -0.015em;
+}
+
+p {
+    line-height: 1.6;
+}
+
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: var(--fs-surface);
+    border-right: 1px solid var(--fs-border);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    letter-spacing: -0.02em;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 0.35rem;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    border-radius: 8px;
+    padding: 0.45rem 0.55rem;
+    transition: background-color 0.15s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: rgba(45, 212, 191, 0.08);
+}
+
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: var(--fs-surface);
+    border: 1px solid var(--fs-border);
+    border-radius: 12px;
+    padding: 1.1rem 1rem;
+    min-height: 110px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--fs-muted);
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(1.4rem, 2.4vw, 2rem);
+    font-weight: 650;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* Forms */
+
+[data-testid="stForm"] {
+    background-color: var(--fs-surface);
+    border: 1px solid var(--fs-border);
+    border-radius: 14px;
+    padding: 1.4rem;
+}
+
+[data-testid="stForm"] label {
+    font-weight: 500;
+}
+
+
+/* Primary action buttons */
+
+[data-testid="stBaseButton-primary"] {
+    background-color: var(--fs-primary);
+    color: #062B28;
+    border: 1px solid var(--fs-primary);
+    border-radius: 9px;
+    min-height: 44px;
+    font-weight: 650;
+    transition: background-color 0.15s ease;
+}
+
+[data-testid="stBaseButton-primary"]:hover {
+    background-color: var(--fs-primary-hover);
+    color: #062B28;
+    border-color: var(--fs-primary-hover);
+}
+
+
+/* Keyboard focus visibility */
+
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--fs-primary) !important;
+    outline-offset: 3px;
+}
+
+
+/* Download buttons */
+
+[data-testid="stDownloadButton"] button {
+    border: 1px solid var(--fs-border);
+    border-radius: 9px;
+    min-height: 44px;
+    transition: border-color 0.15s ease;
+}
+
+[data-testid="stDownloadButton"] button:hover {
+    border-color: var(--fs-primary);
+}
+
+
+/* File upload area */
+
+[data-testid="stFileUploaderDropzone"] {
+    background-color: rgba(45, 212, 191, 0.04);
+    border: 1px dashed #3A6570;
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+
+/* Status messages */
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+
+/* Data tables */
+
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+}
+
+
+/* Expandable sections */
+
+[data-testid="stExpander"] {
+    border-radius: 10px;
+}
+
+
+/* Tabs */
+
+[data-baseweb="tab-list"] {
+    gap: 0.65rem;
+}
+
+[data-baseweb="tab"] {
+    font-weight: 500;
+}
+
+
+/* Section separators */
+
+hr {
+    border-color: var(--fs-border);
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width: 640px) {
+
+    .block-container {
+        padding-top: 3.5rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    h1 {
+        font-size: 1.9rem !important;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 0.85rem;
+        min-height: 90px;
+    }
+
+    [data-testid="stForm"] {
+        padding: 0.9rem;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.4rem;
+    }
+}
+
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    [data-testid="stSidebar"] label,
+    [data-testid="stBaseButton-primary"],
+    [data-testid="stDownloadButton"] button {
+        transition: none;
+    }
+}

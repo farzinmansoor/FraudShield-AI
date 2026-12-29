@@ -1,0 +1,6 @@
+Transaction_ID,Transaction_Amount,Transaction_Type,Transaction_Time,Account_Age,Transaction_Frequency,Location_Category,Device_Type,Previous_Fraud_Count
+DEMO001,25000,Transfer,2026-12-20 02:30:00,45,12,International,Mobile,1
+DEMO002,500,Payment,2026-12-21 14:00:00,1500,2,Domestic,Mobile,0
+DEMO003,150000,Transfer,2026-12-20 01:15:00,12,20,International,Desktop,3
+DEMO004,2000,Withdrawal,2026-12-21 11:00:00,800,3,Domestic,ATM,0
+DEMO005,45000,Transfer,2026-12-21 03:45:00,80,10,International,Mobile,1

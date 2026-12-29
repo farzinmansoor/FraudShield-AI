@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# VS Code
+.vscode/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Ignore experimental model artifacts
+artifacts/*
+!artifacts/deployment/
+!artifacts/deployment/**
+
+# Ignore generated datasets
+data/raw/
+data/processed/
+
+# Keep sample data and dataset documentation
+data/*
+!data/DATASET_DESCRIPTION.md
+!data/samples/
+!data/samples/**
+
+# Ignore large generated reports
+reports/figures/
+reports/metrics/

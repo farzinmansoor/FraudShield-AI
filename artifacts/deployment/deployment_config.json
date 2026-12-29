@@ -1,0 +1,129 @@
+{
+    "project": "FraudShield AI",
+    "model_version": "1.0.0",
+    "model_name": "Regularized Small ANN - Combined",
+    "model_family": "ANN",
+    "deployment_type": "educational_prototype",
+    "calibration": "Sigmoid",
+    "calibration_input": "logit_of_raw_ann_score",
+    "epsilon": 1e-07,
+    "primary_mode": "recall_oriented",
+    "primary_threshold": 0.07242748672392291,
+    "operating_modes": {
+        "default": {
+            "candidate_id": "ann__regularized_small_ann_combined_sigmoid__default",
+            "threshold": 0.5,
+            "validation_precision": 0.42857142857142855,
+            "validation_recall": 0.02564102564102564,
+            "validation_f1": 0.04838709677419355,
+            "validation_alert_rate": 0.004666666666666667,
+            "validation_cost": 1144.0
+        },
+        "f1_optimized": {
+            "candidate_id": "ann__regularized_small_ann_combined_sigmoid__f1_optimized",
+            "threshold": 0.16844068486772487,
+            "validation_precision": 0.28688524590163933,
+            "validation_recall": 0.29914529914529914,
+            "validation_f1": 0.2928870292887029,
+            "validation_alert_rate": 0.08133333333333333,
+            "validation_cost": 907.0
+        },
+        "recall_oriented": {
+            "candidate_id": "ann__regularized_small_ann_combined_sigmoid__recall_oriented",
+            "threshold": 0.07242748672392291,
+            "validation_precision": 0.1564245810055866,
+            "validation_recall": 0.717948717948718,
+            "validation_f1": 0.25688073394495414,
+            "validation_alert_rate": 0.358,
+            "validation_cost": 783.0
+        }
+    },
+    "raw_input_features": [
+        "Transaction_Amount",
+        "Account_Age",
+        "Transaction_Frequency",
+        "Previous_Fraud_Count",
+        "Transaction_Hour",
+        "Transaction_DayOfWeek",
+        "Transaction_Type",
+        "Location_Category",
+        "Device_Type",
+        "Is_Weekend",
+        "Is_Night_Transaction",
+        "Is_New_Account"
+    ],
+    "processed_input_features": [
+        "Transaction_Amount",
+        "Account_Age",
+        "Transaction_Frequency",
+        "Previous_Fraud_Count",
+        "Transaction_Hour",
+        "Transaction_DayOfWeek",
+        "Transaction_Type_Payment",
+        "Transaction_Type_Transfer",
+        "Transaction_Type_Withdrawal",
+        "Location_Category_Domestic",
+        "Location_Category_International",
+        "Device_Type_ATM",
+        "Device_Type_Desktop",
+        "Device_Type_Mobile",
+        "Is_Weekend",
+        "Is_Night_Transaction",
+        "Is_New_Account"
+    ],
+    "preprocessor_output_names": [
+        "Transaction_Amount",
+        "Account_Age",
+        "Transaction_Frequency",
+        "Previous_Fraud_Count",
+        "Transaction_Hour",
+        "Transaction_DayOfWeek",
+        "Transaction_Type_Payment",
+        "Transaction_Type_Transfer",
+        "Transaction_Type_Withdrawal",
+        "Location_Category_Domestic",
+        "Location_Category_International",
+        "Device_Type_ATM",
+        "Device_Type_Desktop",
+        "Device_Type_Mobile",
+        "Is_Weekend",
+        "Is_Night_Transaction",
+        "Is_New_Account"
+    ],
+    "raw_feature_count": 12,
+    "processed_feature_count": 17,
+    "input_dtype": "float32",
+    "positive_class": 1,
+    "negative_class": 0,
+    "model_parameters": 305,
+    "software_versions": {
+        "python": "3.12.16",
+        "platform": "Darwin",
+        "architecture": "arm64",
+        "tensorflow": "2.22.0",
+        "keras": "3.16.0",
+        "scikit_learn": "1.10.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "joblib": "1.6.0"
+    },
+    "test_evaluated_mode": "recall_oriented",
+    "selection_policy": {
+        "primary_criterion": "minimum_cost",
+        "false_negative_cost": 10,
+        "false_positive_cost": 1,
+        "cost_type": "hypothetical_relative_units",
+        "tie_breakers": [
+            "highest_f1",
+            "lowest_log_loss",
+            "candidate_id"
+        ]
+    },
+    "limitations": [
+        "Synthetic dataset",
+        "Hypothetical cost assumptions",
+        "High false positive rate",
+        "Not validated for real banking use",
+        "Alternative modes were not independently tested"
+    ]
+}

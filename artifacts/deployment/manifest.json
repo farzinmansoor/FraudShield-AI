@@ -1,0 +1,35 @@
+{
+    "project": "FraudShield AI",
+    "model_version": "1.0.0",
+    "frozen_config_sha256": "8058e4a1c7572adc2a3b8ced7eb7758a5fcffa928a89d8e9c1a6a64001beaef9",
+    "files": {
+        "calibrator.joblib": {
+            "size_bytes": 880,
+            "sha256": "e2ed86ce59f06f5f7889b4a3b048a9b2c052fe43e244c386a634fbebb2e6fd26"
+        },
+        "deployment_config.json": {
+            "size_bytes": 4269,
+            "sha256": "0a06c8df4263b009ff8beb968c23acc6dfca170d81a333afcb08afc92031d7cd"
+        },
+        "final_model.keras": {
+            "size_bytes": 28044,
+            "sha256": "879204d797e5b82e45add374058906df1996545dc94b88aca37cdd261b65db90"
+        },
+        "predictor.py": {
+            "size_bytes": 14468,
+            "sha256": "ae4d4e3f1d54978bef8c0dd94f73f1aa6fcd4307e7695028e00c944e61249535"
+        },
+        "preprocessor.joblib": {
+            "size_bytes": 4131,
+            "sha256": "79ceabff7e15855ee99b653f396566759fe52fb6488e0b468e6c273e5e543f43"
+        },
+        "requirements.txt": {
+            "size_bytes": 95,
+            "sha256": "d833eb7e3f913da79768bba70eefcac71851baa38bed2d7600d205dbb47711a7"
+        },
+        "test_metrics.json": {
+            "size_bytes": 1163,
+            "sha256": "3b857ed9a4450dc5b254fdf0679c2d39ed18188b2a40fadc45b0224756355605"
+        }
+    }
+}

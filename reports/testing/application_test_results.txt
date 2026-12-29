@@ -1,0 +1,40 @@
+test_01_required_files (tests.test_application.TestFraudShieldApplication.test_01_required_files) ... ok
+test_02_python_syntax (tests.test_application.TestFraudShieldApplication.test_02_python_syntax) ... ok
+test_03_deployment_artifacts (tests.test_application.TestFraudShieldApplication.test_03_deployment_artifacts) ... ok
+test_04_feature_engineering (tests.test_application.TestFraudShieldApplication.test_04_feature_engineering) ... ok
+test_05_feature_boundaries (tests.test_application.TestFraudShieldApplication.test_05_feature_boundaries) ... ok
+test_06_invalid_inputs (tests.test_application.TestFraudShieldApplication.test_06_invalid_inputs) ... ok
+test_07_single_prediction (tests.test_application.TestFraudShieldApplication.test_07_single_prediction) ... ok
+test_08_not_flagged_prediction (tests.test_application.TestFraudShieldApplication.test_08_not_flagged_prediction) ... ok
+test_09_operating_modes (tests.test_application.TestFraudShieldApplication.test_09_operating_modes) ... ok
+test_10_batch_features (tests.test_application.TestFraudShieldApplication.test_10_batch_features) ... ok
+test_11_batch_prediction (tests.test_application.TestFraudShieldApplication.test_11_batch_prediction) ... ok
+test_12_prediction_equivalence (tests.test_application.TestFraudShieldApplication.test_12_prediction_equivalence) ... ok
+test_13_invalid_csv (tests.test_application.TestFraudShieldApplication.test_13_invalid_csv) ... ok
+test_14_empty_batch (tests.test_application.TestFraudShieldApplication.test_14_empty_batch) ... ok
+test_15_probability_chart (tests.test_application.TestFraudShieldApplication.test_15_probability_chart) ... ok
+test_16_performance_metrics (tests.test_application.TestFraudShieldApplication.test_16_performance_metrics) ... ok
+test_17_single_export (tests.test_application.TestFraudShieldApplication.test_17_single_export) ... ok
+test_18_batch_export (tests.test_application.TestFraudShieldApplication.test_18_batch_export) ... ok
+test_19_performance_export (tests.test_application.TestFraudShieldApplication.test_19_performance_export) ... ok
+test_20_csv_formula_protection (tests.test_application.TestFraudShieldApplication.test_20_csv_formula_protection) ... ok
+test_21_ui_styles (tests.test_application.TestFraudShieldApplication.test_21_ui_styles) ... ok
+test_22_threshold_decision_difference (tests.test_application.TestFraudShieldApplication.test_22_threshold_decision_difference) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.964s
+
+OK
+
+Example transaction with different operating mode decisions:
+Transaction_Amount                       500
+Transaction_Type                     Payment
+Transaction_Time         2026-12-21 14:00:00
+Account_Age                              365
+Transaction_Frequency                     10
+Location_Category              International
+Device_Type                           Mobile
+Previous_Fraud_Count                       0
+Fraud Probability: 11.0888%
+Recall Oriented: Flag for Review
+Default: Not Flagged
