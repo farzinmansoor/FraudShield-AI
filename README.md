@@ -2,11 +2,19 @@
 
 ### Explainable Financial Fraud Detection and Risk Analysis Using Machine Learning and Deep Learning
 
-FraudShield AI is an academic machine learning project that analyzes financial transactions, estimates fraud probabilities, and flags potentially suspicious transactions for human review.
+**FraudShield AI** is an academic machine learning project that analyzes financial transactions, estimates fraud probabilities, and flags potentially suspicious transactions for human review.
 
 The project combines traditional machine learning experimentation, an Artificial Neural Network (ANN), probability calibration, configurable decision thresholds, and an interactive Streamlit dashboard.
 
 > **Important:** This is an educational prototype trained on synthetic data. Its predictions are intended for demonstration and human review, not automatic financial decisions. It has not been validated on real banking transaction data.
+
+---
+
+## Live Application
+
+**[Open FraudShield AI – Live Application](PASTE_YOUR_FULL_STREAMLIT_DEPLOYMENT_URL_HERE)**
+
+The application provides single transaction analysis, batch predictions, model performance insights, and downloadable reports.
 
 ---
 
@@ -16,16 +24,17 @@ Financial fraud detection is a challenging classification problem because fraudu
 
 FraudShield AI explores how machine learning and deep learning can help identify potentially fraudulent transactions while examining the trade-offs between fraud detection, false alerts, and missed fraud.
 
-The application provides:
+### Key Features
 
 - Single transaction fraud analysis.
 - Batch transaction predictions using CSV uploads.
 - Estimated fraud probability.
 - Configurable prediction thresholds.
-- Multiple operating modes.
+- Multiple fraud detection operating modes.
 - Model performance and calibration analysis.
 - Illustrative cost analysis.
 - CSV and JSON report exports.
+- Interactive Streamlit dashboard.
 
 ## 2. Problem Statement
 
@@ -49,44 +58,59 @@ The objective of this project is to develop a machine learning-based prototype t
 
 ## 4. Dataset
 
-The project uses a **synthetic financial transaction dataset**.
+The project uses a **synthetic financial transaction dataset** generated for educational experimentation.
 
-| Dataset information | Value |
+| Dataset Information | Value |
 |---|---:|
 | Total transaction records | 10,000 |
-| Independent test records | 1,500 |
 | Training records | 7,000 |
 | Validation records | 1,500 |
+| Independent test records | 1,500 |
 | Engineered features | 17 |
 
-The dataset is generated for educational experimentation. It does not contain verified real-world banking transaction records.
+The dataset does not contain verified real-world banking transaction records.
+
+The data is divided into training, validation, and independent test sets to support model development and evaluation.
 
 ## 5. Technologies Used
 
 | Category | Technologies |
 |---|---|
-| Programming language | Python 3.12 |
-| Data processing | NumPy, Pandas |
-| Data visualization | Matplotlib, Seaborn |
-| Machine learning | Scikit-learn |
-| Deep learning | TensorFlow / Keras |
-| Web application | Streamlit |
-| Model persistence | Joblib |
-| Development tools | VS Code, Git, GitHub |
+| Programming Language | Python 3.12 |
+| Data Processing | NumPy, Pandas |
+| Data Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Deep Learning | TensorFlow / Keras |
+| Web Application | Streamlit |
+| Model Persistence | Joblib |
+| Development Tools | VS Code, Git, GitHub |
 
 ## 6. Machine Learning Techniques
 
 The project explores the following algorithms and techniques:
 
+### Traditional Machine Learning
+
 - Logistic Regression
 - Decision Tree Classifier
 - Random Forest Classifier
 - Isolation Forest for anomaly detection
-- Artificial Neural Network (ANN)
-- Hyperparameter optimization
-- Feature engineering and preprocessing
-- Probability calibration
-- Decision threshold optimization
+
+### Deep Learning
+
+- Artificial Neural Network (ANN) using TensorFlow/Keras.
+- Neural network architecture experiments.
+- Regularization and optimization.
+- Model training and validation.
+
+### Model Optimization
+
+- Hyperparameter optimization.
+- Cross-validation.
+- Feature engineering and preprocessing.
+- Class imbalance handling experiments.
+- Probability calibration.
+- Decision threshold optimization.
 
 The deployed application uses the finalized model and its associated preprocessing and calibration artifacts.
 
@@ -94,7 +118,7 @@ The deployed application uses the finalized model and its associated preprocessi
 
 The finalized Recall Oriented operating mode was evaluated using an independent test dataset containing 1,500 transactions.
 
-### Independent test performance
+### Independent Test Performance
 
 | Metric | Result |
 |---|---:|
@@ -108,7 +132,7 @@ The finalized Recall Oriented operating mode was evaluated using an independent 
 | Log Loss | 0.2407 |
 | Expected Calibration Error | 0.0068 |
 
-### Confusion matrix
+### Confusion Matrix
 
 | Actual / Predicted | Legitimate | Fraud |
 |---|---:|---:|
@@ -123,7 +147,7 @@ However, its precision is relatively low. This means many transactions flagged f
 
 This demonstrates an important fraud detection trade-off: increasing fraud detection can also increase false alerts.
 
-### Baseline comparison
+### Baseline Comparison
 
 A baseline that predicts every transaction as legitimate achieves 92.20% accuracy on this test dataset but detects no fraudulent transactions.
 
@@ -131,9 +155,9 @@ Therefore, accuracy alone is not sufficient to evaluate an imbalanced fraud dete
 
 ## 8. Operating Modes
 
-FraudShield AI provides three configurable operating modes:
+FraudShield AI provides three configurable operating modes.
 
-| Mode | Decision threshold |
+| Mode | Decision Threshold |
 |---|---:|
 | Recall Oriented | 7.24% |
 | F1 Optimized | 16.84% |
@@ -145,7 +169,7 @@ The independent test performance reported above applies specifically to the froz
 
 ## 9. Application Features
 
-### Single Transaction Analysis
+### 9.1 Single Transaction Analysis
 
 - Enter transaction information.
 - Estimate fraud probability.
@@ -154,7 +178,7 @@ The independent test performance reported above applies specifically to the froz
 - Inspect relevant engineered features.
 - Export a prediction report.
 
-### Batch Transaction Analysis
+### 9.2 Batch Transaction Analysis
 
 - Upload a transaction CSV file.
 - Validate and process transaction records.
@@ -164,7 +188,7 @@ The independent test performance reported above applies specifically to the froz
 - Download all predictions as CSV.
 - Download a batch summary as JSON.
 
-### Model Performance Dashboard
+### 9.3 Model Performance Dashboard
 
 The dashboard provides four sections:
 
@@ -173,7 +197,7 @@ The dashboard provides four sections:
 3. **Cost Analysis:** Illustrative comparison of false-positive and false-negative costs.
 4. **Limitations:** Important evaluation constraints and model limitations.
 
-### Report Exports
+### 9.4 Report Exports
 
 The application supports:
 
@@ -182,7 +206,30 @@ The application supports:
 - Batch summary JSON reports.
 - Model performance CSV reports.
 
-## 10. Illustrative Cost Analysis
+## 10. Automated Application Testing
+
+FraudShield AI includes an automated application test suite containing 22 test cases.
+
+**Latest recorded test result: 22 passed, 0 failed.**
+
+The tests cover:
+
+- Required project files and Python syntax.
+- Deployment artifacts and feature engineering.
+- Input validation and boundary conditions.
+- Single transaction predictions.
+- Batch prediction functionality.
+- Prediction consistency.
+- Operating mode and threshold differences.
+- Probability visualization.
+- Model performance metrics.
+- CSV and JSON report exports.
+- CSV formula injection protection.
+- Application UI styles.
+
+These tests help verify the application's core functionality and prediction workflow.
+
+## 11. Illustrative Cost Analysis
 
 The project includes a hypothetical cost comparison using these assumptions:
 
@@ -191,14 +238,14 @@ The project includes a hypothetical cost comparison using these assumptions:
 
 | Measure | Result |
 |---|---:|
-| Baseline cost | 1,170 units |
-| Model cost | 785 units |
-| Illustrative savings | 385 units |
-| Cost reduction | 32.91% |
+| Baseline Cost | 1,170 units |
+| Model Cost | 785 units |
+| Illustrative Savings | 385 units |
+| Cost Reduction | 32.91% |
 
 These are experimental assumptions, not actual financial losses or proven banking savings.
 
-## 11. Project Structure
+## 12. Project Structure
 
 ```text
 FraudShield-AI/
@@ -215,23 +262,44 @@ FraudShield-AI/
 │   └── ui_styles.py
 │
 ├── artifacts/
-│   └── deployment/
-│       ├── calibrator.joblib
-│       ├── deployment_config.json
-│       ├── final_model.keras
-│       ├── manifest.json
-│       ├── predictor.py
-│       ├── preprocessor.joblib
-│       ├── requirements.txt
-│       └── test_metrics.json
+│   ├── ann/
+│   ├── deployment/
+│   │   ├── calibrator.joblib
+│   │   ├── deployment_config.json
+│   │   ├── final_model.keras
+│   │   ├── manifest.json
+│   │   ├── predictor.py
+│   │   ├── preprocessor.joblib
+│   │   ├── requirements.txt
+│   │   └── test_metrics.json
+│   └── final/
 │
 ├── assets/
 │   └── styles.css
 │
 ├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── samples/
+│
 ├── notebooks/
+│
 ├── reports/
+│   ├── figures/
+│   ├── metrics/
+│   ├── testing/
+│   ├── EDA_FINDINGS.md
+│   ├── ML_MODEL_FINDINGS.md
+│   ├── ML_OPTIMIZATION_FINDINGS.md
+│   ├── ANN_DEVELOPMENT_FINDINGS.md
+│   └── FINAL_MODEL_FINDINGS.md
+│
 ├── src/
+│   ├── data/
+│   ├── features/
+│   ├── models/
+│   └── utils/
+│
 ├── tests/
 │
 ├── requirements.txt
@@ -239,7 +307,7 @@ FraudShield-AI/
 └── .gitignore
 ```
 
-## 12. Installation and Execution
+## 13. Installation and Execution
 
 ### Prerequisites
 
@@ -247,40 +315,40 @@ FraudShield-AI/
 - Git
 - Visual Studio Code (recommended)
 
-### Step 1: Clone the repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/farzinmansoor/FraudShield-AI.git
 cd FraudShield-AI
 ```
 
-### Step 2: Create a virtual environment
+### Step 2: Create a Virtual Environment
 
 ```bash
 python3.12 -m venv .venv
 ```
 
-### Step 3: Activate the environment
+### Step 3: Activate the Environment
 
-macOS / Linux:
+**macOS / Linux**
 
 ```bash
 source .venv/bin/activate
 ```
 
-Windows:
+**Windows**
 
 ```bash
 .venv\Scripts\activate
 ```
 
-### Step 4: Install dependencies
+### Step 4: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 5: Run the application
+### Step 5: Run the Application
 
 ```bash
 streamlit run app.py
@@ -290,7 +358,7 @@ Open the local Streamlit address displayed in your terminal.
 
 **Note:** The deployed model artifacts and required project files must be available before running the application.
 
-## 13. Limitations
+## 14. Limitations
 
 - The dataset is synthetic and may not represent real financial fraud patterns.
 - The model has not been validated on real banking data.
@@ -301,7 +369,7 @@ Open the local Streamlit address displayed in your terminal.
 - The illustrative cost analysis depends on hypothetical cost assumptions.
 - Predictions require human review and should not trigger automatic financial decisions.
 
-## 14. Future Enhancements
+## 15. Future Enhancements
 
 - Evaluate the system using real-world, appropriately authorized datasets.
 - Explore advanced anomaly detection methods.
@@ -311,13 +379,17 @@ Open the local Streamlit address displayed in your terminal.
 - Introduce stronger model monitoring and evaluation workflows.
 - Explore secure integration with transaction monitoring systems.
 
-## 15. Project Status
+## 16. Project Status
 
-**Completed academic prototype**
+**Completed Academic Prototype**
 
-The application, model integration, performance dashboard, batch prediction workflow, and report export functionality have been implemented and manually tested.
+The FraudShield AI application, model integration, performance dashboard, batch prediction workflow, and report export functionality have been implemented.
 
-## 16. Developer
+The automated application test suite completed successfully with 22 out of 22 tests passing.
+
+The project is intended for academic learning, experimentation, and demonstration purposes.
+
+## 17. Developer
 
 **Farzin Mansoor**
 
@@ -325,7 +397,10 @@ B.E. Computer Science and Engineering
 Paavai Engineering College
 
 **Project:** FraudShield AI  
-**Primary focus:** Machine Learning, Deep Learning, Financial Fraud Detection, and Python Application Development
+**Primary Focus:** Machine Learning, Deep Learning, Financial Fraud Detection, and Python Application Development
+
+**GitHub Repository:**  
+https://github.com/farzinmansoor/FraudShield-AI
 
 ---
 
