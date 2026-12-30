@@ -12,7 +12,7 @@ The project combines traditional machine learning experimentation, an Artificial
 
 ## Live Application
 
-**[Open FraudShield AI – Live Application](PASTE_YOUR_FULL_STREAMLIT_DEPLOYMENT_URL_HERE)**
+**[Open FraudShield AI – Live Application](https://fraudshield-ai-mkwtm5n3fgkvdxsrvpx84x.streamlit.app/)**
 
 The application provides single transaction analysis, batch predictions, model performance insights, and downloadable reports.
 
